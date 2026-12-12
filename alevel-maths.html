@@ -2,42 +2,288 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A-Level Maths Textbooks | Textbook Hub</title>
-  <meta name="description" content="Explore A-Level Mathematics textbooks, including Edexcel, AQA, Pure Mathematics, Statistics and Mechanics resources.">
-  <link rel="canonical" href="https://textbookhub.github.io/textbookhub/alevel-maths.html">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>A-Level Maths Textbooks & Resources | Textbook Hub</title>
+<meta name="description" content="Explore A-Level Mathematics textbooks and resources for Pure Mathematics, Statistics and Mechanics. Find Edexcel, AQA and OCR study materials.">
+
+<link rel="canonical" href="https://textbookhub.github.io/textbookhub/alevel-maths.html">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fc;
+  color: #17243b;
+  line-height: 1.6;
+}
+
+nav {
+  background: #14294f;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  background: linear-gradient(135deg, #14294f, #284d85);
+  color: white;
+  padding: 85px 8%;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  margin-bottom: 18px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #dce7f8;
+  font-size: 17px;
+}
+
+.hero a {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 13px 25px;
+  background: white;
+  color: #14294f;
+  text-decoration: none;
+  border-radius: 9px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 55px 22px;
+}
+
+.section-title {
+  font-size: 29px;
+  margin-bottom: 12px;
+}
+
+.intro {
+  color: #627087;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 15px;
+  border: 1px solid #e5eaf2;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px #14294f12;
+}
+
+.card .symbol {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #68758a;
+  font-size: 14px;
+}
+
+.exam {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  border: 1px solid #e5eaf2;
+}
+
+.exam h3 {
+  margin-bottom: 8px;
+}
+
+.exam p {
+  color: #68758a;
+}
+
+.note {
+  background: #e9effa;
+  padding: 25px;
+  border-radius: 14px;
+  margin-top: 35px;
+}
+
+footer {
+  background: #14294f;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+footer a {
+  color: #dce7f8;
+  text-decoration: none;
+}
+
+@media(max-width: 600px) {
+  .hero {
+    padding: 65px 20px;
+  }
+
+  nav {
+    padding: 17px 20px;
+  }
+}
+</style>
 </head>
+
 <body>
-  <header>
-    <h1> A-Level Mathematics Textbooks</h1>
-    <p>Find mathematics textbooks and learning resources for A-Level students.</p>
-    <a href="index.html">Back to Textbook Hub</a>
-  </header>
 
-  <main>
-    <h2>Explore A-Level Maths</h2>
-    <p>Discover resources covering the main areas of A-Level Mathematics.</p>
+<nav>
+  <div class="logo">Textbook Hub</div>
+  <a href="index.html">Home →</a>
+</nav>
 
-    <h2>Pure Mathematics</h2>
-    <p>Explore algebra, functions, calculus, trigonometry and coordinate geometry.</p>
+<header class="hero">
+  <h1>A-Level Mathematics</h1>
+  <p>
+    Explore A-Level Mathematics textbooks and learning
+    resources. From Pure Mathematics to Statistics and
+    Mechanics, find resources to support your studies.
+  </p>
+  <a href="index.html">Explore Textbooks</a>
+</header>
 
-    <h2>Statistics</h2>
-    <p>Find resources covering probability, statistical distributions and data analysis.</p>
+<main>
 
-    <h2>Mechanics</h2>
-    <p>Explore forces, motion, kinematics and mathematical modelling.</p>
+<section class="container">
+  <h2 class="section-title">Explore Mathematics</h2>
+  <p class="intro">
+    Discover the three main areas of A-Level Mathematics
+    and explore the topics covered in each.
+  </p>
 
-    <h2>Exam boards</h2>
-    <ul>
-      <li>Edexcel A-Level Mathematics</li>
-      <li>AQA A-Level Mathematics</li>
-      <li>OCR A-Level Mathematics</li>
-    </ul>
-  </main>
+  <div class="grid">
 
-  <footer>
-    <p>Textbook Hub — Find the book. Find your way.</p>
-  </footer>
+    <article class="card">
+      <div class="symbol">∑</div>
+      <h3>Pure Mathematics</h3>
+      <p>
+        Explore algebra, functions, differentiation,
+        integration, trigonometry, exponentials and
+        coordinate geometry.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">📊</div>
+      <h3>Statistics</h3>
+      <p>
+        Study probability, statistical distributions,
+        hypothesis testing, sampling and data analysis.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">⚙️</div>
+      <h3>Mechanics</h3>
+      <p>
+        Explore forces, motion, kinematics, Newton's laws
+        and mathematical modelling.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Find Your Exam Board</h2>
+  <p class="intro">
+    Explore A-Level Mathematics resources across
+    different UK examination boards.
+  </p>
+
+  <div class="grid">
+
+    <article class="exam">
+      <h3>Edexcel</h3>
+      <p>
+        Resources covering Edexcel A-Level Mathematics
+        and its Pure, Statistics and Mechanics components.
+      </p>
+    </article>
+
+    <article class="exam">
+      <h3>AQA</h3>
+      <p>
+        Explore resources for the AQA A-Level
+        Mathematics specification.
+      </p>
+    </article>
+
+    <article class="exam">
+      <h3>OCR</h3>
+      <p>
+        Discover resources covering OCR A-Level
+        Mathematics.
+      </p>
+    </article>
+
+  </div>
+
+  <div class="note">
+    <h3>Looking for a textbook?</h3>
+    <p>
+      Return to Textbook Hub to search for educational
+      books by subject, level and exam board.
+    </p>
+    <p style="margin-top:15px">
+      <a href="index.html">Browse Textbook Hub →</a>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Textbook Hub — Find the book. Find your way.</p>
+  <p style="margin-top:8px">
+    <a href="index.html">Back to homepage</a>
+  </p>
+</footer>
+
 </body>
 </html>
+
